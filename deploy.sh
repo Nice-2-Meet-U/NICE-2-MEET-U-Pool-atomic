@@ -12,7 +12,7 @@ FUNCTION_NAME="match-cleanup-handler"
 # TODO: Replace DB_PASS with Secret Manager reference
 DB_USER="gb2975"
 DB_PASS="Ciociaobio26@"  # SECURITY WARNING: Move to Secret Manager
-DB_NAME="matches"
+DB_NAME="pools"
 
 echo "🚀 Deploying Nice-2-Meet-U-Match Infrastructure..."
 echo ""
